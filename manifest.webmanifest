@@ -1,0 +1,11 @@
+{
+  "name": "PESS Wallets",
+  "short_name": "PESS Wallets",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5fb",
+  "theme_color": "#1f108e",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}
